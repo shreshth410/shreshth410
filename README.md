@@ -74,14 +74,3 @@ I'm a B.Tech Computer Science student with a strong focus on **Machine Learning,
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shreshth410&theme=dark&hide_border=false&include_all_commits=false&count_private=false" /><br/>
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreshth410&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
-</p>
-
----
