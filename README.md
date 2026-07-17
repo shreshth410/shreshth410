@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a B.Tech Computer Science student with a strong focus on **Machine Learning, Deep Learning, and AI-powered systems**. I enjoy building impactful, real-world projects — from AI-driven healthcare tools to intelligent music recommendation engines.
+I'm a B.Tech Computer Science student with a strong focus on **Machine Learning and AI-powered systems**. I enjoy building impactful, real-world projects — from AI-driven healthcare tools to intelligent music recommendation engines.
 
 - 🔭 &nbsp;Currently working on: **AI powered Auto-QA evaluation pipeline**
 - 🌱 &nbsp;Currently learning: **Deep Learning · NLP · MLOps**
