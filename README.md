@@ -4,6 +4,10 @@
   <em>CSE Undergrad &nbsp;|&nbsp; ML Enthusiast &nbsp;|&nbsp; 9x Hackathon Winner &nbsp;|&nbsp; <a href="https://shreshth-kabra.vercel.app">About Me!</a></em>
 </p>
 
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500"/>
+</div>
+
 ## 👨‍💻 About Me
 
 I'm a B.Tech Computer Science student with a strong focus on **Machine Learning and AI-powered systems**. I enjoy building impactful, real-world projects — from AI-driven healthcare tools to intelligent music recommendation engines.
