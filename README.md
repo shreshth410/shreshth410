@@ -12,7 +12,7 @@
 
 I'm a B.Tech Computer Science student with a strong focus on **Machine Learning and AI-powered systems**. I enjoy building impactful, real-world projects — from AI-driven healthcare tools to intelligent music recommendation engines.
 
-- 🔭 &nbsp;Currently working on: **AI powered Auto-QA evaluation pipeline**
+- 🔭 &nbsp;Currently working on: **InternAtlas: AI-Enabled internship finder**
 - 🌱 &nbsp;Currently learning: **Deep Learning · NLP · MLOps**
 - 🏆 &nbsp;Recent highlight: **1st place @ Enigma ML Contest 2026**
 - 💬 &nbsp;Ask me about: **Machine Learning · Python · REST APIs**
